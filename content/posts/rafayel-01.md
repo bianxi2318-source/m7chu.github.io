@@ -2,7 +2,7 @@
 date: 2024-06-07
 lastmod: 2026-05-04
 title: "海神的結局"
-description: "為了利莫里亞。"
+description: "：為了利莫里亞。"
 categories: ["語擦"]
 tags: ["祁煜"]
 draft: false

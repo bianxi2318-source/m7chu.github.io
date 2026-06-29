@@ -56,9 +56,28 @@ languageCode = "zh-tw"
     weight     = 3
 
 # ── 社交連結 ──────────────────────────────────────────
-[[params.social]]
+[[menu.social]]
     identifier = "github"
     name       = "GitHub"
     url        = "https://github.com/m7chu"
-    [params.social.params]
-        icon = "brand-github"
+
+[[menu.social]]
+    identifier = "ao3"
+    name       = "AO3"
+    url        = "https://archiveofourown.org/users/m7chu"
+    [menu.social.params]
+        icon = "brand-ao3"
+
+[[menu.social]]
+    identifier = "threads"
+    name       = "Threads"
+    url        = "https://threads.net/@el0ise47"
+    [menu.social.params]
+        icon = "brand-threads"
+
+[[menu.social]]
+    identifier = "rss"
+    name       = "RSS"
+    url        = "/index.xml"
+    [menu.social.params]
+        icon = "rss"
